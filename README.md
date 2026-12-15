@@ -1,1 +1,1 @@
-just download zip and open the standalone.
+just download zip, unzip it, and open the standalone.
